@@ -4,4 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-cpal = "0.15"
+cpal = "0.16.0"
+clap = { version = "4.5.51", features = ["derive"] }
+inquire = "0.7"
+ctrlc = "3.4"
+hound = "3.5"
